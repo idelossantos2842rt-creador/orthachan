@@ -1,13 +1,11 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Orthacha | Official Portfolio</title>
-  <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    /* Estilos personalizados para suavizar scroll */
     html { scroll-behavior: smooth; }
   </style>
 </head>
@@ -15,7 +13,7 @@
 
   <!-- NAVBAR -->
   <nav class="fixed top-0 left-0 w-full z-50 bg-neutral-950/80 backdrop-blur-md border-b border-neutral-800 px-6 py-4 flex justify-between items-center">
-    <span class="tracking-widest text-xl font-light uppercase">Orthacha</span>
+    <span class="tracking-widest text-2xl font-light uppercase">Orthacha</span>
     <div class="space-x-6 text-sm uppercase tracking-wider text-neutral-400">
       <a href="#about" class="hover:text-white transition">Sobre Mí</a>
       <a href="#editorial" class="hover:text-white transition">Editoriales</a>
@@ -24,25 +22,44 @@
     </div>
   </nav>
 
-  <!-- PÁGINA 1: PORTADA -->
-  <section class="relative h-screen flex items-center justify-center text-center overflow-hidden">
-    <img src="Orthacha_fotos/foto37.img.jpeg" alt="Orthacha Cover" class="absolute inset-0 w-full h-full object-cover opacity-60">
-    <div class="relative z-10 space-y-4">
-      <h1 class="text-6xl md:text-8xl font-extralight tracking-widest uppercase">Orthacha</h1>
-      <p class="text-lg md:text-xl font-light tracking-widest text-neutral-300 uppercase">International Model</p>
+  <!-- PÁGINA 1: PORTADA (ROSTRO COMPLETO Y TEXTO ENMARCADO) -->
+  <section class="relative h-screen w-full flex flex-col justify-between items-center bg-neutral-950 overflow-hidden py-12">
+    <!-- Imagen de fondo alineada arriba para no cortar la cabeza -->
+    <img 
+      src="Orthacha_fotos/foto37.img.jpeg" 
+      alt="Orthacha Cover" 
+      class="absolute inset-0 w-full h-full object-cover object-top opacity-60 pointer-events-none" 
+    />
+
+    <!-- Degradado suave para dar contraste al texto -->
+    <div class="absolute inset-0 bg-gradient-to-b from-neutral-950/70 via-transparent to-neutral-950/80 pointer-events-none"></div>
+
+    <!-- Título y Subtítulo arriba para dejar el rostro libre -->
+    <div class="relative z-10 text-center mt-16">
+      <h1 class="text-6xl md:text-8xl font-extralight tracking-widest uppercase drop-shadow-2xl text-white">
+        Orthacha
+      </h1>
+      <p class="text-sm md:text-lg font-light tracking-[0.3em] text-neutral-300 uppercase mt-2 drop-shadow-md">
+        International Model
+      </p>
+    </div>
+
+    <!-- Flecha / Indicador de Scroll -->
+    <div class="relative z-10 text-xs tracking-widest text-neutral-400 uppercase animate-pulse mb-4">
+      ↓ Scroll
     </div>
   </section>
 
   <!-- PÁGINA 2: SOBRE MÍ -->
   <section id="about" class="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
     <div class="space-y-6">
-      <h2 class="text-3xl font-light uppercase tracking-widest text-neutral-200">Sobre Mí</h2>
-      <p class="text-neutral-400 leading-relaxed font-light">
+      <h2 class="text-4xl font-light uppercase tracking-widest text-neutral-200">Sobre Mí</h2>
+      <p class="text-neutral-400 leading-relaxed font-light text-lg">
         Modelo profesional con proyección internacional. Apasionada por la alta moda, la expresión editorial y la presencia imponente en pasarela. Con una trayectoria enriquecida por colaboraciones exclusivas y marcas de renombre.
       </p>
     </div>
-    <div>
-      <img src="Orthacha_fotos/foto34.img.jpeg" alt="Orthacha Portrait" class="w-full h-[500px] object-cover rounded-sm shadow-2xl">
+    <div class="bg-neutral-900 rounded-sm flex items-center justify-center p-2">
+      <img src="Orthacha_fotos/foto34.img.jpeg" alt="Orthacha Portrait" class="w-full h-[500px] object-contain rounded-sm shadow-2xl" />
     </div>
   </section>
 
@@ -50,11 +67,15 @@
   <section class="bg-neutral-900 py-24">
     <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
       <div class="grid grid-cols-2 gap-4">
-        <img src="Orthacha_fotos/foto25.img.jpeg" alt="Digital Full Body" class="w-full h-80 object-cover rounded-sm">
-        <img src="Orthacha_fotos/foto36.img.jpeg" alt="Digital Profile" class="w-full h-80 object-cover rounded-sm">
+        <div class="bg-neutral-800 rounded-sm flex items-center justify-center p-2">
+          <img src="Orthacha_fotos/foto25.img.jpeg" alt="Digital Full Body" class="w-full h-[350px] object-contain rounded-sm" />
+        </div>
+        <div class="bg-neutral-800 rounded-sm flex items-center justify-center p-2">
+          <img src="Orthacha_fotos/foto36.img.jpeg" alt="Digital Profile" class="w-full h-[350px] object-contain rounded-sm" />
+        </div>
       </div>
       <div class="space-y-6">
-        <h2 class="text-3xl font-light uppercase tracking-widest">Perfil Técnico & Medidas</h2>
+        <h2 class="text-4xl font-light uppercase tracking-widest">Perfil Técnico & Medidas</h2>
         <div class="grid grid-cols-2 gap-4 text-neutral-300 font-light border-t border-neutral-800 pt-6">
           <div><span class="text-neutral-500 uppercase text-xs block">Estatura</span> 178 cm</div>
           <div><span class="text-neutral-500 uppercase text-xs block">Busto</span> 82 cm</div>
@@ -69,11 +90,11 @@
 
   <!-- PÁGINA 4: TRAYECTORIA PROFESIONAL -->
   <section class="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
-    <div>
-      <img src="Orthacha_fotos/foto4.img.jpeg" alt="Trayectoria" class="w-full h-[550px] object-cover rounded-sm">
+    <div class="bg-neutral-900 rounded-sm flex items-center justify-center p-2">
+      <img src="Orthacha_fotos/foto4.img.jpeg" alt="Trayectoria" class="w-full h-[500px] object-contain rounded-sm" />
     </div>
     <div class="space-y-6">
-      <h2 class="text-3xl font-light uppercase tracking-widest">Trayectoria & Experiencia</h2>
+      <h2 class="text-4xl font-light uppercase tracking-widest">Trayectoria & Experiencia</h2>
       <ul class="space-y-4 text-neutral-400 font-light border-l border-neutral-800 pl-6">
         <li>
           <strong class="text-white block font-normal">Campañas Editoriales & Moda</strong>
@@ -93,77 +114,113 @@
 
   <!-- PÁGINA 5: EDITORIAL & HIGH FASHION -->
   <section id="editorial" class="max-w-6xl mx-auto px-6 py-24">
-    <h2 class="text-3xl font-light uppercase tracking-widest mb-12 text-center">High Fashion & Editorial</h2>
+    <h2 class="text-4xl font-light uppercase tracking-widest mb-12 text-center">High Fashion & Editorial</h2>
     <div class="grid md:grid-cols-3 gap-6">
-      <img src="Orthacha_fotos/foto31.img.jpeg" alt="Editorial 1" class="w-full h-96 object-cover rounded-sm hover:opacity-90 transition">
-      <img src="Orthacha_fotos/foto37.img.jpeg" alt="Jenny Polanco" class="w-full h-96 object-cover rounded-sm hover:opacity-90 transition">
-      <img src="Orthacha_fotos/foto30.img.jpeg" alt="Mohda Larimar" class="w-full h-96 object-cover rounded-sm hover:opacity-90 transition">
-    </div>
-  </section>
-
-  <!-- PÁGINA 6: PASARELA / RUNWAY (6 FOTOS) -->
-  <section id="runway" class="bg-neutral-900 py-24">
-    <div class="max-w-6xl mx-auto px-6">
-      <h2 class="text-3xl font-light uppercase tracking-widest mb-12 text-center">Runway & Fashion Shows</h2>
-      <div class="grid md:grid-cols-3 gap-6">
-        <img src="Orthacha_fotos/foto38.img.jpeg" alt="Alfaparf Frontal" class="w-full h-96 object-cover rounded-sm">
-        <img src="Orthacha_fotos/foto39.img.jpeg" alt="Alfaparf Perfil" class="w-full h-96 object-cover rounded-sm">
-        <img src="Orthacha_fotos/foto11.img.jpeg" alt="Pasarela Exterior" class="w-full h-96 object-cover rounded-sm">
-        <img src="Orthacha_fotos/foto17.img.jpeg" alt="Pasarela Velo" class="w-full h-96 object-cover rounded-sm">
-        <img src="Orthacha_fotos/foto26.img.jpeg" alt="Cierre Abrigo Rojo" class="w-full h-96 object-cover rounded-sm">
-        <img src="Orthacha_fotos/foto12.img.jpeg" alt="Pasarela 6" class="w-full h-96 object-cover rounded-sm">
+      <div class="bg-neutral-900 rounded-sm flex items-center justify-center p-2">
+        <img src="Orthacha_fotos/foto31.img.jpeg" alt="Editorial 1" class="w-full h-[450px] object-contain rounded-sm hover:opacity-90 transition" />
+      </div>
+      <div class="bg-neutral-900 rounded-sm flex items-center justify-center p-2">
+        <img src="Orthacha_fotos/foto37.img.jpeg" alt="Jenny Polanco" class="w-full h-[450px] object-contain rounded-sm hover:opacity-90 transition" />
+      </div>
+      <div class="bg-neutral-900 rounded-sm flex items-center justify-center p-2">
+        <img src="Orthacha_fotos/foto30.img.jpeg" alt="Mohda Larimar" class="w-full h-[450px] object-contain rounded-sm hover:opacity-90 transition" />
       </div>
     </div>
   </section>
 
-  <!-- PÁGINA 7: COMERCIAL & MARCAS (6 FOTOS) -->
-  <section class="max-w-6xl mx-auto px-6 py-24">
-    <h2 class="text-3xl font-light uppercase tracking-widest mb-12 text-center">Comercial & Marcas</h2>
-    <div class="grid md:grid-cols-3 gap-6">
-      <img src="Orthacha_fotos/foto15.img.jpeg" alt="Playa" class="w-full h-80 object-cover rounded-sm">
-      <img src="Orthacha_fotos/foto8.img.jpeg" alt="Lookbook" class="w-full h-80 object-cover rounded-sm">
-      <img src="Orthacha_fotos/foto9.img.jpeg" alt="Catálogo" class="w-full h-80 object-cover rounded-sm">
-      <img src="Orthacha_fotos/foto10.img.jpeg" alt="Comercial" class="w-full h-80 object-cover rounded-sm">
-      <img src="Orthacha_fotos/foto28.img.jpeg" alt="Selective Professional" class="w-full h-80 object-cover rounded-sm">
-      <img src="Orthacha_fotos/foto7.img.jpeg" alt="Vestido Floral" class="w-full h-80 object-cover rounded-sm">
+  <!-- PÁGINA 6: PASARELA / RUNWAY -->
+  <section id="runway" class="bg-neutral-900 py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-light uppercase tracking-widest mb-12 text-center">Runway & Fashion Shows</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-neutral-800 rounded-sm flex items-center justify-center p-2">
+          <img src="Orthacha_fotos/foto38.img.jpeg" alt="Alfaparf Frontal" class="w-full h-[450px] object-contain rounded-sm" />
+        </div>
+        <div class="bg-neutral-800 rounded-sm flex items-center justify-center p-2">
+          <img src="Orthacha_fotos/foto39.img.jpeg" alt="Alfaparf Perfil" class="w-full h-[450px] object-contain rounded-sm" />
+        </div>
+        <div class="bg-neutral-800 rounded-sm flex items-center justify-center p-2">
+          <img src="Orthacha_fotos/foto11.img.jpeg" alt="Pasarela Exterior" class="w-full h-[450px] object-contain rounded-sm" />
+        </div>
+        <div class="bg-neutral-800 rounded-sm flex items-center justify-center p-2">
+          <img src="Orthacha_fotos/foto17.img.jpeg" alt="Pasarela Velo" class="w-full h-[450px] object-contain rounded-sm" />
+        </div>
+        <div class="bg-neutral-800 rounded-sm flex items-center justify-center p-2">
+          <img src="Orthacha_fotos/foto26.img.jpeg" alt="Cierre Abrigo Rojo" class="w-full h-[450px] object-contain rounded-sm" />
+        </div>
+        <div class="bg-neutral-800 rounded-sm flex items-center justify-center p-2">
+          <img src="Orthacha_fotos/foto12.img.jpeg" alt="Pasarela 6" class="w-full h-[450px] object-contain rounded-sm" />
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- PÁGINA 8: FILOSOFÍA (2 FOTOS) -->
+  <!-- PÁGINA 7: COMERCIAL & MARCAS -->
+  <section class="max-w-6xl mx-auto px-6 py-24">
+    <h2 class="text-4xl font-light uppercase tracking-widest mb-12 text-center">Comercial & Marcas</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-neutral-900 rounded-sm flex items-center justify-center p-2">
+        <img src="Orthacha_fotos/foto15.img.jpeg" alt="Playa" class="w-full h-[350px] object-contain rounded-sm" />
+      </div>
+      <div class="bg-neutral-900 rounded-sm flex items-center justify-center p-2">
+        <img src="Orthacha_fotos/foto8.img.jpeg" alt="Lookbook" class="w-full h-[350px] object-contain rounded-sm" />
+      </div>
+      <div class="bg-neutral-900 rounded-sm flex items-center justify-center p-2">
+        <img src="Orthacha_fotos/foto9.img.jpeg" alt="Catálogo" class="w-full h-[350px] object-contain rounded-sm" />
+      </div>
+      <div class="bg-neutral-900 rounded-sm flex items-center justify-center p-2">
+        <img src="Orthacha_fotos/foto10.img.jpeg" alt="Comercial" class="w-full h-[350px] object-contain rounded-sm" />
+      </div>
+      <div class="bg-neutral-900 rounded-sm flex items-center justify-center p-2">
+        <img src="Orthacha_fotos/foto28.img.jpeg" alt="Selective Professional" class="w-full h-[350px] object-contain rounded-sm" />
+      </div>
+      <div class="bg-neutral-900 rounded-sm flex items-center justify-center p-2">
+        <img src="Orthacha_fotos/foto7.img.jpeg" alt="Vestido Floral" class="w-full h-[350px] object-contain rounded-sm" />
+      </div>
+    </div>
+  </section>
+
+  <!-- PÁGINA 8: FILOSOFÍA -->
   <section class="bg-neutral-900 py-24">
     <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
       <div class="grid grid-cols-2 gap-4">
-        <img src="Orthacha_fotos/foto14.img.jpeg" alt="Filosofía Movimiento" class="w-full h-80 object-cover rounded-sm">
-        <img src="Orthacha_fotos/foto24.img.jpeg" alt="Filosofía Arte" class="w-full h-80 object-cover rounded-sm">
+        <div class="bg-neutral-800 rounded-sm flex items-center justify-center p-2">
+          <img src="Orthacha_fotos/foto14.img.jpeg" alt="Filosofía Movimiento" class="w-full h-[350px] object-contain rounded-sm" />
+        </div>
+        <div class="bg-neutral-800 rounded-sm flex items-center justify-center p-2">
+          <img src="Orthacha_fotos/foto24.img.jpeg" alt="Filosofía Arte" class="w-full h-[350px] object-contain rounded-sm" />
+        </div>
       </div>
       <div class="space-y-6">
-        <h2 class="text-3xl font-light uppercase tracking-widest">Mi Filosofía</h2>
-        <blockquote class="text-lg text-neutral-300 font-light italic leading-relaxed border-l-2 border-neutral-700 pl-4">
+        <h2 class="text-4xl font-light uppercase tracking-widest">Mi Filosofía</h2>
+        <blockquote class="text-xl text-neutral-300 font-light italic leading-relaxed border-l-2 border-neutral-700 pl-4">
           "El modelaje no es solo portar prendas; es dar vida a una visión, transformar la luz y conectar emociones puras a través de la presencia."
         </blockquote>
       </div>
     </div>
   </section>
 
-  <!-- PÁGINA 9: VISIÓN (1 FOTO) -->
+  <!-- PÁGINA 9: VISIÓN -->
   <section class="max-w-4xl mx-auto px-6 py-24 text-center space-y-8">
-    <h2 class="text-3xl font-light uppercase tracking-widest">Mi Visión</h2>
-    <p class="text-neutral-400 font-light leading-relaxed max-w-2xl mx-auto">
+    <h2 class="text-4xl font-light uppercase tracking-widest">Mi Visión</h2>
+    <p class="text-neutral-400 font-light leading-relaxed max-w-2xl mx-auto text-lg">
       Trascender fronteras visuales, redefinir la belleza editorial y ser la voz estética de marcas que apuestan por la audacia y la autenticidad.
     </p>
-    <img src="Orthacha_fotos/foto35.img.jpeg" alt="Visión Beauty Shot" class="w-full h-[500px] object-cover rounded-sm shadow-2xl">
+    <div class="bg-neutral-900 rounded-sm flex items-center justify-center p-2">
+      <img src="Orthacha_fotos/foto35.img.jpeg" alt="Visión Beauty Shot" class="w-full h-[500px] object-contain rounded-sm shadow-2xl" />
+    </div>
   </section>
 
-  <!-- PÁGINA 10: CONTACTO & CIERRE (1 FOTO) -->
+  <!-- PÁGINA 10: CONTACTO & CIERRE -->
   <section id="contact" class="bg-neutral-900 py-24">
     <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-      <div>
-        <img src="Orthacha_fotos/foto6.img.jpeg" alt="Orthacha Contacto" class="w-full h-[500px] object-cover rounded-sm">
+      <div class="bg-neutral-800 rounded-sm flex items-center justify-center p-2">
+        <img src="Orthacha_fotos/foto6.img.jpeg" alt="Orthacha Contacto" class="w-full h-[500px] object-contain rounded-sm" />
       </div>
       <div class="space-y-8">
-        <h2 class="text-3xl font-light uppercase tracking-widest">Contacto & Bookings</h2>
+        <h2 class="text-4xl font-light uppercase tracking-widest">Contacto & Bookings</h2>
         <div class="space-y-4 text-neutral-300 font-light">
-          <p><span class="text-neutral-500 uppercase text-xs block">Email</span> noeorthacha@gmail.com</p>
+          <p><span class="text-neutral-500 uppercase text-xs block">Email</span> noerthacha@gmail.com</p>
           <p><span class="text-neutral-500 uppercase text-xs block">Instagram</span> @orthacha_a</p>
           <p><span class="text-neutral-500 uppercase text-xs block">Agencia / Representación</span> Independent / Direct Booking</p>
         </div>
